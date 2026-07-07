@@ -1,0 +1,21 @@
+# Mental Health Triage — ML Service Dependencies
+
+# API
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+python-multipart==0.0.12
+pydantic==2.10.3
+
+# ML
+scikit-learn==1.5.2
+sklearn-crfsuite==0.5.0
+shap==0.46.0
+numpy==1.26.4
+
+# NLP (spaCy — download model separately)
+spacy==3.8.3
+# After installing: python -m spacy download en_core_web_sm
+
+# Dev / Testing
+pytest==8.3.3
+httpx==0.28.0        # for FastAPI TestClient
