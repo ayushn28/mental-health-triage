@@ -1,0 +1,167 @@
+CLINICAL KNOWLEDGE BASE — Mental Health Triage Assistant
+
+--- SECTION 1: DEPRESSION ---
+
+Major Depressive Disorder (MDD) — DSM-5 Criteria:
+Five or more symptoms during same 2-week period:
+1. Depressed mood most of the day
+2. Markedly diminished interest or pleasure (anhedonia)
+3. Significant weight change or appetite change
+4. Insomnia or hypersomnia
+5. Psychomotor agitation or retardation
+6. Fatigue or loss of energy
+7. Feelings of worthlessness or excessive guilt
+8. Diminished ability to think or concentrate
+9. Recurrent thoughts of death or suicidal ideation
+
+CBT Interventions for Depression:
+- Behavioral Activation: Schedule pleasant activities to break withdrawal cycle. Start small.
+- Cognitive Restructuring: Identify and challenge negative automatic thoughts using thought records.
+- Activity Monitoring: Track daily activities and mood to identify patterns.
+- Problem-Solving Therapy: Break overwhelming problems into manageable steps.
+- Pleasant Events Scheduling: Schedule enjoyable activities to counteract anhedonia.
+
+DBT Skills for Depression:
+- Opposite Action: Act opposite to emotion urge. If depression urges isolation, engage with others.
+- Accumulate Positives: Build positive experiences through short-term and long-term goals.
+- PLEASE skills: treat PhysicaL illness, balance Eating, avoid mood-Altering substances, balance Sleep, get Exercise.
+
+--- SECTION 2: ANXIETY DISORDERS ---
+
+Generalized Anxiety Disorder (GAD) — DSM-5 Criteria:
+- Excessive anxiety and worry about multiple events
+- Difficulty controlling the worry
+- Three or more: restlessness, fatigue, difficulty concentrating, irritability, muscle tension, sleep disturbance
+- Duration: at least 6 months
+
+Panic Disorder — DSM-5 Criteria:
+- Recurrent unexpected panic attacks
+- Persistent concern about additional panic attacks
+- Symptoms: palpitations, sweating, shortness of breath, chest pain, dizziness, fear of losing control
+
+CBT Interventions for Anxiety:
+- Psychoeducation: Explain fight-or-flight response and how avoidance maintains anxiety.
+- Exposure Therapy: Gradual exposure to feared stimuli using fear hierarchy from least to most feared.
+- Cognitive Restructuring: Challenge catastrophic thinking.
+- Relaxation Training: Diaphragmatic breathing — inhale 4 counts, hold 2, exhale 6.
+- Worry Time: Schedule specific 15-minute daily worry period.
+- Interoceptive Exposure: For panic, deliberately induce mild physical sensations to reduce fear.
+
+For Adolescent Anxiety:
+- 5-4-3-2-1 Grounding: Name 5 things you see, 4 touch, 3 hear, 2 smell, 1 taste.
+- Thought Records with simple language and visual aids.
+- Parent involvement in exposure hierarchies.
+- Coping Cards: Small cards with coping statements the client carries.
+
+--- SECTION 3: TRAUMA AND PTSD ---
+
+PTSD — DSM-5 Criteria:
+- Exposure to actual or threatened death, serious injury, or sexual violence
+- Intrusion symptoms: flashbacks, nightmares, distressing memories
+- Avoidance of trauma-related stimuli
+- Negative alterations in cognition and mood
+- Duration: more than 1 month
+
+Evidence-Based Interventions for Trauma:
+- Trauma-Focused CBT (TF-CBT): Psychoeducation, relaxation, affective modulation, cognitive coping, trauma narrative.
+- EMDR: Eight-phase protocol targeting traumatic memories using bilateral stimulation.
+- Prolonged Exposure: Imaginal and in-vivo exposure to trauma memories and avoided situations.
+- Stabilization Phase: Before trauma processing, focus on grounding skills and emotion regulation.
+
+Grounding Techniques for Trauma:
+- Physical: Feel feet on floor, notice physical sensations in body.
+- Mental: Count backwards from 100 by 7s, describe surroundings in detail.
+- Soothing: Visualize favorite place, repeat comforting statement.
+
+--- SECTION 4: SUICIDAL IDEATION AND CRISIS INTERVENTION ---
+
+Risk Assessment Framework:
+- Ideation: Frequency, intensity, duration of suicidal thoughts
+- Plan: Presence of specific plan
+- Means: Access to means, especially firearms, medications
+- Intent: Level of intent to act on thoughts
+- Protective Factors: Reasons for living, social support, religious beliefs
+
+Safety Planning (Stanley-Brown Model):
+1. Warning signs that a crisis may be developing
+2. Internal coping strategies the patient can do alone
+3. Social contacts and settings that provide distraction
+4. People the patient can ask for help
+5. Professionals and agencies to contact during crisis
+6. Making the environment safe through means restriction
+
+Crisis De-escalation Techniques:
+- Active listening without judgment
+- Validate emotional pain without validating suicidal behavior
+- Explore reasons for living
+- Focus on temporary nature of pain
+- Never leave a high-risk client alone
+
+For Adolescents in Crisis:
+- Engage parents/guardians as part of safety plan
+- Remove access to means — work with parents on means restriction
+- Follow up within 24-48 hours after crisis contact
+
+--- SECTION 5: COGNITIVE DISTORTIONS REFERENCE ---
+
+All-or-Nothing Thinking: Seeing things in black and white.
+Intervention: Help client identify grey areas.
+
+Catastrophizing: Expecting the worst possible outcome.
+Intervention: What is the realistic probability?
+
+Mind Reading: Assuming you know what others are thinking.
+Intervention: Ask for evidence. Encourage direct communication.
+
+Personalization: Blaming yourself for things outside your control.
+Intervention: Pie chart technique — identify all contributing factors.
+
+Emotional Reasoning: Believing something is true because it feels true.
+Intervention: Distinguish feelings from facts.
+
+Overgeneralization: Drawing broad conclusions from a single event.
+Intervention: Is this always true or just sometimes?
+
+Should Statements: Rigid rules about how you or others must behave.
+Intervention: Replace should with prefer.
+
+--- SECTION 6: WORKING WITH SPECIFIC POPULATIONS ---
+
+Adolescents (13-18):
+- Developmental context: Identity formation, peer relationships, academic pressure
+- Use collaborative, non-authoritative stance
+- Involve family where appropriate
+- Address social media and cyberbullying as potential stressors
+- Preferred interventions: behavioral activation, problem-solving, social skills training
+
+Adults in Workplace Stress:
+- Burnout assessment: exhaustion, cynicism, reduced efficacy
+- Work-life boundary setting as therapeutic goal
+- Assertiveness training for workplace conflicts
+
+Elderly Clients:
+- Screen for cognitive decline
+- Address grief and loss themes
+- Adapt CBT — simpler homework, more repetition
+- Social isolation as primary risk factor
+
+--- SECTION 7: ESCALATION AND MONITORING ---
+
+Signs of Deterioration Across Sessions:
+- Increasing depression or anxiety scores across 2-3 consecutive sessions
+- Reduction in between-session activity and engagement
+- Increased hopelessness statements
+- Emerging or increasing suicidal ideation
+- Missed sessions — strong predictor of dropout and crisis
+
+When to Escalate to Supervisor:
+- Any active suicidal ideation with plan or intent
+- Psychotic symptoms emerging
+- Inability to contract for safety
+- Three or more consecutive sessions showing clinical deterioration
+
+Common Medications:
+- SSRIs (fluoxetine, sertraline, escitalopram): First-line for depression and anxiety. Takes 4-6 weeks.
+- SNRIs (venlafaxine, duloxetine): For depression, anxiety, chronic pain.
+- Benzodiazepines (clonazepam, lorazepam): Short-term anxiety relief. Caution — dependence risk.
+- Mood Stabilizers (lithium): For bipolar disorder. Requires regular blood level monitoring.

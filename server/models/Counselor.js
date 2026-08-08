@@ -49,10 +49,9 @@ const CounselorSchema = new mongoose.Schema(
 );
 
 // ── Hash password before save ──────────────────────────────────────────────
-CounselorSchema.pre("save", async function (next) {
-  if (!this.isModified("password")) return next();
+CounselorSchema.pre("save", async function () {
+  if (!this.isModified("password")) return;
   this.password = await bcrypt.hash(this.password, 12);
-  next();
 });
 
 // ── Instance method: compare password ─────────────────────────────────────
